@@ -32,7 +32,8 @@ jobs:
           java-version: 21
 
       - uses: android-actions/setup-android@v3
-
+        with:
+          accept-android-sdk-licenses: true
       - run: cd android && chmod +x gradlew && ./gradlew assembleDebug
 
       - uses: actions/upload-artifact@v4

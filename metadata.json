@@ -1,0 +1,6 @@
+{
+  "name": "SARA — Female AI Voice Assistant",
+  "description": "SARA is a calm, intelligent, friendly female AI voice assistant speaking conversational Hindi and English with natural human-like speech.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
